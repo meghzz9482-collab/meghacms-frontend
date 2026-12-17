@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>CollegeDesk – Sign in</title>
+<link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+<link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<meta name="theme-color" content="#0284C7">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+<div class="auth">
+  <section class="auth-art">
+    <div class="brand" style="padding:0"><img class="logo-img" src="assets/logo-icon.svg" alt="CollegeDesk logo" width="40" height="40">CollegeDesk</div>
+    <h2>One place for everything on campus.</h2>
+    <p>Attendance, timetables, results, fees and announcements for students, faculty and administrators.</p>
+    <ul>
+      <li><i>✓</i> Role-based access for every portal</li>
+      <li><i>✓</i> Live attendance and results</li>
+      <li><i>✓</i> Fees, hall tickets and leave in one place</li>
+    </ul>
+  </section>
+  <section class="auth-form">
+    <div class="auth-box">
+      <div class="m-brand"><img class="logo-img" src="assets/logo-icon.svg" alt="" width="44" height="44"><span>CollegeDesk</span></div>
+      <h1>Welcome back</h1>
+      <p class="sub">Sign in to continue to your portal.</p>
+      <div class="tabs" id="tabs">
+        <button type="button" data-p="student" class="on">Student</button>
+        <button type="button" data-p="faculty">Faculty</button>
+        <button type="button" data-p="admin">Admin</button>
+      </div>
+      <form id="loginForm" class="row" novalidate>
+        <div><label for="identifier" id="idLabel">USN or email</label><input id="identifier" autocomplete="username" required></div>
+        <div><label for="password">Password</label><input id="password" type="password" autocomplete="current-password" required></div>
+        <div class="err" id="loginErr" hidden></div>
+        <button class="btn primary" id="loginBtn" style="justify-content:center;padding:10px">Sign in</button>
+      </form>
+      <div class="links"><button type="button" id="forgotBtn">Forgot password?</button><button type="button" id="signupBtn">Create an account</button></div>
+      <div class="hint" id="hint"></div>
+    </div>
+  </section>
+</div>
+<script src="js/config.js"></script>
+<script src="js/api.js"></script>
+<script src="js/ui.js"></script>
+<script src="js/login.js"></script>
+</body>
+</html>
